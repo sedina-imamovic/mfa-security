@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QR</title>
+</head>
+<body>
+
+<h2>Scan QR Code</h2>
+
+<img th:src="'https://api.qrserver.com/v1/create-qr-code/?data=' + ${qrUrl}"/>
+
+<p>Scan with Microsoft Authenticator</p>
+
+<p>Step 1: Scan QR with Microsoft Authenticator</p>
+<p>Step 2: After scanning, click continue to login</p>
+
+<a href="/login?registered=true">Continue</a>
+
+</body>
+</html>
